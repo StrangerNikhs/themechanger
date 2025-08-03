@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom CSS for theme transitions */
+* {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Theme-specific custom properties */
+:root {
+  --transition-duration: 0.3s;
+}
+
+/* Custom scrollbar for Theme 2 */
+.theme-2::-webkit-scrollbar {
+  width: 8px;
+}
+
+.theme-2::-webkit-scrollbar-track {
+  background: #374151;
+}
+
+.theme-2::-webkit-scrollbar-thumb {
+  background: #f59e0b;
+  border-radius: 4px;
+}
+
+.theme-2::-webkit-scrollbar-thumb:hover {
+  background: #d97706;
+}
